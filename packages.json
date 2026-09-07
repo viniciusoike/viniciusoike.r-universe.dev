@@ -12,6 +12,10 @@
     "url": "https://github.com/viniciusoike/ekioplot"
   },
   {
+    "package": "ekiotable",
+    "url": "https://github.com/viniciusoike/ekiotable"
+  },
+  {
     "package": "ggconsulting",
     "url": "https://github.com/viniciusoike/ggconsulting"
   },
