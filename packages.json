@@ -36,6 +36,10 @@
     "url": "https://github.com/viniciusoike/metrosp"
   },
   {
+    "package": "odsp",
+    "url": "https://github.com/viniciusoike/odsp"
+  },
+  {
     "package": "realestatebr",
     "url": "https://github.com/viniciusoike/realestatebr"
   },
