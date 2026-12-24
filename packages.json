@@ -25,7 +25,8 @@
   },
   {
     "package": "empresasbr",
-    "url": "https://github.com/viniciusoike/empresasbr"
+    "url": "https://github.com/viniciusoike/empresasbr",
+    "branch": "*release"
   },
   {
     "package": "ggconsulting",
